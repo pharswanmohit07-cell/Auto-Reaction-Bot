@@ -1,9 +1,11 @@
 name: Deploy to Cloudflare Workers
 
+permissions:
+  contents: read
+
 on: 
   workflow_dispatch:
       
-
 jobs:
   deploy:
     runs-on: ubuntu-latest
